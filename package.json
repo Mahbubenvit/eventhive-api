@@ -12,7 +12,7 @@
     "db:init": "tsx ./src/db/init.ts"
   },
   "engines": {
-    "node": ">=22"
+    "node": "24.x"
   },
   "keywords": ["express", "typescript", "postgresql", "events", "booking"],
   "license": "ISC",
