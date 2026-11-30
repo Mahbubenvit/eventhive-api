@@ -4,7 +4,7 @@ A modular backend for community events and ticket booking: organizers publish ev
 
 | | |
 |---|---|
-| **Live API** | `https://<your-app>.onrender.com` ← replace |
+| **Live API** | https://eventhive-api-xk17.onrender.com
 | **Interview video** | `https://drive.google.com/...` ← replace |
 | **Base path** | `/api/v1` |
 
