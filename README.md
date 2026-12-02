@@ -10,7 +10,7 @@ A modular backend for community events and ticket booking: organizers publish ev
 
 ## Tech stack
 
-Node.js 22 · TypeScript (strict) · Express 5 · PostgreSQL via native `pg` Pool (raw parameterized SQL, no ORM) · bcrypt · jsonwebtoken · Zod · tsup (build) · tsx (dev)
+Node.js 24 · TypeScript (strict) · Express 5 · PostgreSQL via native `pg` Pool (raw parameterized SQL, no ORM) · bcrypt · jsonwebtoken · Zod · tsup (build) · tsx (dev)
 
 ## Architecture
 
@@ -57,7 +57,7 @@ src/
 ## Getting started
 
 ```bash
-git clone https://github.com/<you>/eventhive-api.git
+git clone https://github.com/Mahbubenvit/eventhive-api.git
 cd eventhive-api
 npm install
 cp .env.example .env      # then fill in the values
