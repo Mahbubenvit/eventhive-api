@@ -5,7 +5,7 @@ A modular backend for community events and ticket booking: organizers publish ev
 | | |
 |---|---|
 | **Live API** | https://eventhive-api-xk17.onrender.com|
-| **Interview video** | https://drive.google.com/file/d/1i7xR8vD_V_IBOBgRHdYZfFfTlI7ar6fA/view?usp=sharing |
+| **Interview video** | https://drive.google.com/file/d/1KLwphjeChY85XGbk1RtMHSsV-nYT9rSr/view?usp=sharing |
 | **Base path** | `/api/v1` |
 
 ## Tech stack
