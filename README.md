@@ -1,4 +1,4 @@
-# 🎉 EventHive API
+# EventHive API
 
 A modular backend for community events and ticket booking: organizers publish events with a fixed seat count, attendees book and cancel tickets, and seat inventory stays correct even when many people book at once.
 
